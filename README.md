@@ -1,6 +1,6 @@
 # oneshot-analog-fix
 A .gptk configuration for OneShot World Machine Edition (PortMaster) that toggles the dpad with a button combination to emulate a mouse.
-(Might also work for devices and games with similar issues idk.)
+(Might also work for other devices and ports with similar issues idk.)
 
 ## Installation
 1. Copy `oneshot.gptk` into your port folder (.../ports/oneshotwme) (or wherever you like if you want to mess with the .sh)
