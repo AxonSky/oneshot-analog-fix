@@ -1,0 +1,8 @@
+   mouse_speed = 8
+
+add_mouse = true
+
+   up = mouse_movement_up
+   down = mouse_movement_down
+   left = mouse_movement_left
+   right = mouse_movement_right
